@@ -1,11 +1,11 @@
 {
-    "version": "v20261228075128-02da514",
+    "version": "v20261228113227-31979b6",
     "description": "FinalBurn Neo (Nightly Build - Updatable)",
     "homepage": "https://github.com/finalburnneo/FBNeo",
     "license": "https://github.com/finalburnneo/FBNeo/blob/master/src/license.txt",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dondonoobo/my-scoop-bucket/releases/download/fbneo-nightly-latest/windows-x86_64-v20261228075128-02da514.zip",
+            "url": "https://github.com/dondonoobo/my-scoop-bucket/releases/download/fbneo-nightly-latest/windows-x86_64-v20261228113227-31979b6.zip",
             "bin": [
                 [
                     "fbneo64.exe",
@@ -18,10 +18,10 @@
                     "FinalBurn Neo (Nightly)"
                 ]
             ],
-            "hash": "e742913e266b92751c17720b76ad064a9ea2f2a0ab862d2ed2f554d1be05913f"
+            "hash": "b84b036b5d45e4590a1f79644fc9a528558b7847ee267da680afa0d828651aab"
         },
         "32bit": {
-            "url": "https://github.com/dondonoobo/my-scoop-bucket/releases/download/fbneo-nightly-latest/windows-x86_32-v20261228075128-02da514.zip",
+            "url": "https://github.com/dondonoobo/my-scoop-bucket/releases/download/fbneo-nightly-latest/windows-x86_32-v20261228113227-31979b6.zip",
             "bin": [
                 [
                     "fbneo.exe",
@@ -34,7 +34,7 @@
                     "FinalBurn Neo (Nightly)"
                 ]
             ],
-            "hash": "5b5c9096a00d5778b88ce3a8cba48472c69a170819aef81df74402f6ae9603c0"
+            "hash": "5b610e49d26b8b51ed38890bb619c9df5c09fca8a28fe6a9c0f3512194ba0fd8"
         }
     },
     "persist": [
