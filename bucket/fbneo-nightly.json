@@ -5,7 +5,7 @@
     "license": "https://github.com/finalburnneo/FBNeo/blob/master/src/license.txt",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/finalburnneo/FBNeo/releases/download/latest/windows-x86_64.zip",
+            "url": "https://github.com/dondonoobo/my-scoop-bucket/releases/download/fbneo-nightly-latest/windows-x86_64-v20261228030635-3422264.zip",
             "bin": [
                 [
                     "fbneo64.exe",
@@ -17,10 +17,11 @@
                     "fbneo64.exe",
                     "FinalBurn Neo (Nightly)"
                 ]
-            ]
+            ],
+            "hash": "575a3c9d926e13300e2124af38ddd345026f46c597b46bcd37d62756205f0401"
         },
         "32bit": {
-            "url": "https://github.com/finalburnneo/FBNeo/releases/download/latest/windows-x86_32.zip",
+            "url": "https://github.com/dondonoobo/my-scoop-bucket/releases/download/fbneo-nightly-latest/windows-x86_32-v20261228030635-3422264.zip",
             "bin": [
                 [
                     "fbneo.exe",
@@ -32,7 +33,8 @@
                     "fbneo.exe",
                     "FinalBurn Neo (Nightly)"
                 ]
-            ]
+            ],
+            "hash": "393624ed206442ddc25c406af903feee2b0794e81c8b3b08e769363eae14a28f"
         }
     },
     "persist": [
@@ -58,8 +60,5 @@
             "Write-Output ('v{0}-{1}' -f $published.ToUniversalTime().ToString('yyyyMMddHHmmss'), $commit.Substring(0,7).ToLower())"
         ],
         "regex": "^(v[0-9]{14}-[0-9a-f]{7,40})$"
-    },
-    "autoupdate": {
-        
     }
 }
